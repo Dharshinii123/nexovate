@@ -1,0 +1,160 @@
+/<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <title>NEXOVATE'27 | Beyond the Next</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="header">
+    <a class="brand" href="#home"><span class="brand-symbol">N</span><span>NEXOVATE<span class="year">'27</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+  <a href="#home">Home</a>
+  <a href="#events">Events</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+    <a class="header-cta" href="#events">Register now <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> THE NEXT-GEN COLLEGE FEST</div>
+        <h1>THINK<br><span class="stroke">BEYOND</span><br>THE NEXT<span class="cyan">.</span></h1>
+        <p>Ideas meet innovation. Talent meets opportunity.<br>One stage. Countless ways to stand out.</p>
+        <div class="hero-buttons"><a class="button-primary" href="#events">Explore events <span>↗</span></a><a class="button-quiet" href="#about">Discover NEXOVATE ↓</a></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div><div class="visual-ring ring-c"></div>
+        <div class="visual-core"><span>N</span><small>20 27</small></div>
+        <span class="visual-label label-a">FUTURE / 2027</span><span class="visual-label label-b">CREATE · COMPETE · CONNECT</span>
+        <span class="spark spark-a"></span><span class="spark spark-b"></span>
+      </div>
+      <div class="hero-foot"><span>SCROLL TO EXPLORE</span><i></i><span>01 / 03</span></div>
+    </section>
+
+    <section class="countdown-wrap">
+      <div><div class="kicker">DON'T MISS YOUR MOMENT</div><h2>REGISTRATION <em>CLOSES IN.</em></h2><p>Registration closes on <strong id="deadlineLabel">20 January 2027 · 11:59 PM</strong></p></div>
+      <div class="countdown" id="countdown">
+        <div class="time"><strong id="days">00</strong><small>DAYS</small></div><b>:</b>
+        <div class="time"><strong id="hours">00</strong><small>HOURS</small></div><b>:</b>
+        <div class="time"><strong id="minutes">00</strong><small>MINUTES</small></div><b>:</b>
+        <div class="time"><strong id="seconds">00</strong><small>SECONDS</small></div>
+      </div>
+    </section>
+
+    <section class="events section" id="events">
+      <div class="section-heading"><div><div class="kicker">PICK YOUR ARENA</div><h2>FIND YOUR <em>EVENT.</em></h2></div><p>Bring your skills. Bring your energy.<br>There's a challenge waiting for you.</p></div>
+      <div class="filters" role="group" aria-label="Filter events">
+        <button class="filter active" data-filter="All">All events <span>08</span></button>
+        <button class="filter" data-filter="Technical">Technical</button>
+        <button class="filter" data-filter="Non-Technical">Non-technical</button>
+      </div>
+      <div class="event-grid" id="eventGrid"></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-logo">N<span>'27</span></div>
+      <div><div class="kicker">WHAT IS NEXOVATE?</div><h2>NOT JUST AN EVENT.<br><em>AN EXPERIENCE.</em></h2><p>NEXOVATE'27 brings curious minds together to explore ideas, challenge limits and celebrate creativity. Step in, take part and make your mark.</p><a class="button-primary" href="#events">Find your event <span>↗</span></a></div>
+    </section>
+
+    <section class="department-section" aria-labelledby="departmentHeading">
+      <div class="kicker">OUR DEPARTMENTS</div>
+      <h2 id="departmentHeading">ORGANISED <em>BY.</em></h2>
+      <div class="department-logo-container">
+        <div class="department-logo">
+          <img src="images/csda-logo.webp" alt="CSDA logo">
+        </div>
+        <div class="department-logo">
+          <img src="images/cdcc-logo.webp" alt="CDCC logo">
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+  <div class="section-heading">
+    <div>
+      <div class="kicker">GET IN TOUCH</div>
+      <h2>CONTACT <em>US.</em></h2>
+    </div>
+    <p>Have questions about NEXOVATE'27?<br>
+       We're here to help.</p>
+  </div>
+
+  <div class="contact-details">
+
+    <div class="contact-card">
+      <span class="contact-icon">⌂</span>
+      <h3>College</h3>
+      <p>Kongu Engineering College</p>
+    </div>
+
+    <div class="contact-card">
+      <span class="contact-icon">✉</span>
+      <h3>Email Us</h3>
+      <p>
+        <a href="mailto:csd@kongu.edu">csd@kongu.edu</a>
+      </p>
+    </div>
+
+  </div>
+</section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-symbol">N</span><span>NEXOVATE<span class="year">'27</span></span></a><span>CREATE. COMPETE. CONNECT.</span><span>© 2027 NEXOVATE</span></footer>
+
+  <div class="modal" id="registrationModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="formTitle">
+      <button class="close-modal" id="closeModal" aria-label="Close registration form">×</button>
+      <div class="kicker">YOUR NEXT CHALLENGE STARTS HERE</div>
+      <h2 id="formTitle">EVENT <em>REGISTRATION</em></h2>
+      <p class="selected-event" id="selectedEvent"></p>
+      <form id="registrationForm">
+        <div class="form-grid">
+          <label>Full name <span>*</span><input name="name" required autocomplete="name" placeholder="Enter your full name"></label>
+          <label>Email address <span>*</span><input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+          <label>Phone number <span>*</span><input name="phone" type="tel" required pattern="[0-9+() -]{7,18}" autocomplete="tel" placeholder="Your contact number"></label>
+          <label>College name <span>*</span><input name="college" required placeholder="College / institution"></label>
+          <label>Department <span>*</span><input name="department" required placeholder="e.g. Computer Science"></label>
+          <label>Year of study <span>*</span><select name="year" required><option value="">Choose your year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option><option>Other</option></select></label>
+          <label class="team-field">
+  Team name <span>*</span>
+  <input name="teamName" id="teamName" required placeholder="Enter your team name">
+</label>
+
+<label class="team-field">
+  Team size <span>*</span>
+  <input
+    type="number"
+    name="teamSize"
+    id="teamSize"
+    min="1"
+    value="1"
+    required
+  >
+  <small id="teamSizeHint">Check the maximum team size for this event.</small>
+</label>
+
+<div class="wide team-field" id="memberNamesContainer">
+  <label>Team member names <span>*</span></label>
+  <div id="memberNameFields"></div>
+</div>
+          <label class="wide">Anything else? <textarea name="notes" rows="3" placeholder="Optional message"></textarea></label>
+        </div>
+        <p class="required-note">* Required fields. Please check your details before submitting.</p>
+        <button class="button-primary submit-button" type="submit">Complete registration <span>↗</span></button>
+        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
